@@ -189,7 +189,7 @@ async def paraphrase_text(request: ParaphraseRequest):
                     api_key=api_key,
                     session_id="paraphrase-session",
                     system_message=system_message
-                ).with_model("gemini", "gemini-2.5-flash-preview-09-2025")
+                ).with_model("gemini", "gemini-2.5-flash")
                 
                 user_message = UserMessage(text=request.original_text)
                 response = await chat.send_message(user_message)
